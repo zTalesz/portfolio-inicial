@@ -1,83 +1,119 @@
-# Tales Lima – Portfólio em Tecnologia, Dados e IA
+# 👋 Olá, eu sou o Tales Lima
 
-Olá, me chamo Tales Lima, sou estudante de Análise e Desenvolvimento de Sistemas e estou construindo minha carreira na área de tecnologia com foco em Python, análise de dados, automação de processos e Inteligência Artificial.
-
-Sempre tive interesse por tecnologia e, nos últimos meses, venho me dedicando a transformar esse interesse em prática, desenvolvendo projetos, estudando constantemente e buscando oportunidades onde eu possa aprender ainda mais e gerar impacto real através de soluções baseadas em dados.
-
-Este portfólio foi criado para reunir meus aprendizados, projetos e evolução ao longo da minha jornada na área de TI.
-
----
-
-## O que você vai encontrar neste portfólio
-
-Aqui compartilho projetos e estudos relacionados a:
-
-- Programação em Python
-- Lógica de programação
-- Análise e tratamento de dados
-- Power BI e construção de dashboards
-- Noções básicas de SQL
-- Automação de tarefas
-- Organização e estruturação de informações
-- Introdução à Inteligência Artificial e LLMs
-
-Todos os projetos aqui publicados fazem parte do meu processo de aprendizagem e mostram minha evolução prática na área de tecnologia.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas pela UNIP  
+📊 Foco em Dados, Engenharia de Dados e Desenvolvimento  
+🐍 Python • SQL • MySQL • Power BI • Git  
+🚀 Transformando aprendizado em projetos práticos
 
 ---
 
-## Sobre mim
+## 🧑‍💻 Sobre mim
 
-Tenho perfil analítico, gosto de resolver problemas, sou organizado e tenho facilidade para aprender coisas novas. Valorizo muito o trabalho em equipe, a boa comunicação e a busca constante por evolução pessoal e profissional.
+Sou estudante de **Análise e Desenvolvimento de Sistemas** e estou construindo minha carreira na área de tecnologia, com interesse em **Dados, Engenharia de Dados e Desenvolvimento**.
 
-Já atuei em projetos envolvendo organização de dados, criação de relatórios e acompanhamento de métricas, o que fortaleceu minha capacidade de análise e atenção aos detalhes. Busco sempre entender não apenas o “como”, mas também o “porquê” das coisas, o que me ajuda a evoluir com mais consistência.
+Venho desenvolvendo conhecimentos em **Python, SQL, MySQL, Power BI e Git**, aplicando esses conhecimentos em projetos acadêmicos e pessoais.
 
-Acredito que a tecnologia pode transformar negócios e melhorar processos, e é exatamente isso que me motiva a seguir nessa área.
+Gosto de transformar aquilo que estudo em projetos práticos, buscando entender não apenas como uma tecnologia funciona, mas também como ela pode ser utilizada para resolver problemas reais.
 
----
-
-## Objetivo profissional
-
-Busco uma oportunidade de estágio ou posição inicial na área de tecnologia, dados ou Inteligência Artificial, onde eu possa:
-
-- Aprender com profissionais experientes
-- Contribuir com dedicação, organização e responsabilidade
-- Aplicar na prática tudo que venho estudando
-- Evoluir técnica e profissionalmente dentro de um ambiente inovador
-
-Tenho grande interesse em atuar em empresas que valorizam a inovação, o aprendizado contínuo e o desenvolvimento de pessoas.
+Atualmente, estou em busca da minha **primeira oportunidade de estágio em Tecnologia**, onde possa aplicar meus conhecimentos, aprender com profissionais experientes e continuar evoluindo tecnicamente.
 
 ---
 
-## Tecnologias e ferramentas em estudo
+## 📊 Áreas de interesse
+
+- Análise de Dados
+- Engenharia de Dados
+- Desenvolvimento
+- Automação de processos
+- Bancos de dados
+- APIs e integração de dados
+- Desenvolvimento de soluções baseadas em dados
+
+---
+
+## 🛠️ Tecnologias e ferramentas
+
+### Linguagens e desenvolvimento
 
 - Python
+- C#
+- SQL
+
+### Dados e bancos de dados
+
+- MySQL
+- SQLite
+- Pandas
 - Power BI
-- SQL (básico)
-- Git & GitHub
-- Análise de Dados
-- Lógica de Programação
-- Inteligência Artificial (introdução)
-- Automação de Processos
+- Análise e tratamento de dados
+
+### Desenvolvimento e ferramentas
+
+- Git
+- GitHub
+- Streamlit
+- ASP.NET Core
+- Entity Framework Core
+- APIs
 
 ---
 
-## Próximos passos neste portfólio
+## 🚀 Projetos em destaque
 
-Pretendo adicionar em breve:
+### 🎓 SIGA-U — Sistema Integrado de Gestão Acadêmica
 
-- Projetos em Python voltados para automação e análise de dados
-- Dashboards desenvolvidos em Power BI
-- Pequenas aplicações utilizando lógica de programação
-- Estudos relacionados a Inteligência Artificial
+**Python • Streamlit • Pandas • Plotly**
 
-Este portfólio estará em constante atualização conforme eu for evoluindo nos meus estudos e projetos.
+Sistema desenvolvido para gerenciamento acadêmico, com diferentes níveis de acesso e funcionalidades voltadas para alunos, professores, coordenação e administração.
+
+O projeto envolve autenticação, gerenciamento de informações, operações de cadastro e dashboards para visualização de dados.
 
 ---
 
-## Contato
+### 📦 Stoque.me — Sistema de Gestão de Inventário e Vendas
 
-- GitHub: https://github.com/zTalesz  
-- LinkedIn: https://linkedin.com/in/tales-limaa  
-- E-mail: teleslima432@gmail.com  
+**C# • ASP.NET Core • Entity Framework Core • SQLite**
 
-Fique à vontade para entrar em contato. Será um prazer conversar e compartilhar mais sobre minha trajetória e objetivos.
+Sistema desenvolvido para auxiliar pequenos comércios no gerenciamento de estoque e vendas.
+
+O projeto possui funcionalidades relacionadas ao controle de estoque, operações de venda, dashboards, alertas de estoque, controle de produtos por validade e geração de relatórios.
+
+---
+
+## 📚 Atualmente estudando
+
+- Aprofundamento em Python
+- SQL e bancos de dados
+- Análise e tratamento de dados
+- Power BI
+- APIs e integração de dados
+- Fundamentos de Engenharia de Dados
+- Desenvolvimento de projetos práticos
+
+---
+
+## 🎯 Objetivo profissional
+
+Busco minha primeira oportunidade de **estágio em Tecnologia**, principalmente nas áreas de:
+
+**Dados • Engenharia de Dados • Desenvolvimento**
+
+Quero fazer parte de um ambiente onde possa aprender com profissionais experientes, contribuir com dedicação e transformar meus conhecimentos em soluções utilizadas no mundo real.
+
+---
+
+## 📈 Em constante evolução
+
+Este perfil representa minha evolução durante minha formação em Análise e Desenvolvimento de Sistemas.
+
+Estou constantemente estudando, desenvolvendo projetos e buscando transformar conhecimento em prática.
+
+> **Aprender, construir e evoluir.** 🚀
+
+---
+
+## 📫 Contato
+
+- 💼 [LinkedIn](https://linkedin.com/in/tales-limaa)
+- 📧 **teleslima432@gmail.com**
+- 🐙 [GitHub](https://github.com/zTalesz)
